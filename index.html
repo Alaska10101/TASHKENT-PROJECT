@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Business Class Mixed-Use Development Project · Tashkent, Uzbekistan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000;
+  --ink:#0a0a0a;
+  --paper:#fff;
+  --soft:#f6f6f6;
+  --line:#000;
+  --rule:#e3e3e3;
+  --muted:#777;
+  --pad:clamp(20px,4vw,56px);
+  --maxw:1440px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Open Sans',system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:#000;color:#fff}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(58px,8vh,120px) 0;border-top:1px solid var(--line)}
+.hero{min-height:92vh;background:#000;color:#fff;display:flex;align-items:end;border-top:none;padding:120px 0 48px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -10% 0 -10%;height:42%;background:linear-gradient(0deg,#000 0%,rgba(0,0,0,.72) 44%,rgba(0,0,0,0) 100%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:end;width:100%}
+.hero h1{font-size:clamp(54px,9vw,142px);font-weight:300;line-height:.96;letter-spacing:-.04em;max-width:10ch}
+.hero .place{font-size:clamp(22px,2.4vw,36px);font-weight:300;line-height:1.25;letter-spacing:-.02em;margin-top:24px}
+.hero-card{border:1px solid #fff;padding:34px;display:flex;flex-direction:column;gap:20px;background:rgba(0,0,0,.5)}
+.hero-card div{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#cfcfcf;font-weight:700}
+.hero-card strong{display:block;color:#fff;font-size:26px;letter-spacing:-.01em;text-transform:none;font-weight:400;margin-top:8px}
+.section-head{display:grid;grid-template-columns:140px 1fr;gap:28px;margin-bottom:52px;align-items:start}
+.section-head .idx{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800;padding-top:12px}
+.section-head h2{font-size:clamp(40px,5.8vw,84px);font-weight:300;line-height:1;letter-spacing:-.03em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#000;border:1px solid #000}
+.card{background:#fff;padding:34px;min-height:190px;display:flex;flex-direction:column;gap:14px}
+.dark{background:#000;color:#fff;border-top:1px solid #000}
+.dark .card{background:#0b0b0b;color:#fff;border-color:#222}
+.dark .muted{color:#b9b9b9}
+.label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800}
+.big{font-size:clamp(42px,5vw,72px);font-weight:300;line-height:1;letter-spacing:-.03em}
+.muted{color:var(--muted)}
+p{font-size:16px;max-width:72ch}
+ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+li{position:relative;padding-left:24px;font-size:16px}
+li:before{content:"";position:absolute;left:0;top:.75em;width:13px;height:1px;background:currentColor}
+.block{border-top:1px solid var(--line);padding-top:28px}
+.block + .block{margin-top:42px}
+.two{align-items:start}
+.two > .block, .diagram-wrap > .block{margin-top:0}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:190px 1fr auto;gap:28px;align-items:start;padding:26px 0;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .value{font-size:clamp(28px,3.2vw,46px);font-weight:300;line-height:1;text-align:right;white-space:nowrap;letter-spacing:-.02em}
+table{width:100%;border-collapse:collapse;border-top:1px solid var(--line)}
+th,td{text-align:left;padding:20px 14px;border-bottom:1px solid var(--rule);font-size:16px;vertical-align:top}
+th{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800;border-bottom:1px solid var(--line)}
+td:last-child,th:last-child{text-align:right}
+tr.total td{font-weight:700;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#000;border:1px solid #000}
+.stat{background:#fff;padding:30px}.stat .n{font-size:clamp(44px,5vw,72px);font-weight:300;line-height:1;letter-spacing:-.03em}.stat .u{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800;margin-top:8px}.stat .d{font-size:13px;color:#777;margin-top:6px}
+.diagram-wrap{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:center}
+.building-svg{width:100%;max-width:470px;display:block;margin:0 auto}
+.callout{background:#000;color:#fff;padding:36px;border:1px solid #000}.callout .big{font-size:clamp(36px,4.8vw,70px)}
+.equity{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#000;border:1px solid #000}.equity>div{background:#fff;padding:42px}.equity .pct{font-size:clamp(56px,7vw,96px);font-weight:300;letter-spacing:-.04em;line-height:1}
+.equity-feature{margin-top:46px}
+.equity-feature .ef-head{display:grid;grid-template-columns:180px 1fr;gap:34px;align-items:start;margin-bottom:40px}
+.equity-feature .ef-kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800;line-height:1.45;padding-top:10px}
+.equity-feature .ef-title{font-size:clamp(42px,6vw,88px);font-weight:300;line-height:1;letter-spacing:-.04em}
+.equity-feature .ef-title em{font-style:italic;font-weight:300}
+.equity-feature .ef-grid{display:grid;grid-template-columns:minmax(320px,1fr) minmax(420px,1.35fr);gap:58px;align-items:start}
+.equity-donut-wrap{display:flex;justify-content:center;align-items:center;padding:18px 0 0}
+.equity-donut{width:min(100%,360px);aspect-ratio:1;border-radius:50%;background:conic-gradient(#000 0 80%, #bdbdbd 80% 100%);position:relative;border:2px solid #111}
+.equity-donut:before{content:"";position:absolute;inset:22%;background:#fff;border-radius:50%}
+.equity-donut .label80,.equity-donut .label20{position:absolute;font-size:24px;font-weight:800;letter-spacing:.02em;z-index:2}
+.equity-donut .label80{right:16%;bottom:15%;color:#fff}
+.equity-donut .label20{left:18%;top:18%;color:#000}
+.equity-side{padding-top:8px}
+.equity-row{display:grid;grid-template-columns:190px 1fr;gap:18px;align-items:center;padding:30px 0;border-top:1px solid #111}
+.equity-row .num{font-size:clamp(62px,8vw,108px);font-weight:300;line-height:.9;letter-spacing:-.05em}
+.equity-row .num .pc{font-size:.52em;vertical-align:baseline}
+.equity-row .info .ttl{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800;margin-bottom:8px}
+.equity-row .info p{font-size:16px;color:#7d7d7d;max-width:none}
+.equity-approval{margin-top:34px;background:#f1f1f1;padding:34px 38px;border:1px solid #e4e4e4}
+.equity-approval .ttl{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800;margin-bottom:16px}
+.equity-approval p{font-size:16px;color:#444;max-width:none}
+
+.numbered{counter-reset:item;gap:22px}.numbered>li{padding-left:0;border-top:1px solid var(--rule);padding-top:22px}.numbered>li:before{display:none}.numbered h3{font-size:clamp(24px,3vw,38px);font-weight:400;line-height:1.12;letter-spacing:-.02em;margin-bottom:14px}.numbered h3:before{counter-increment:item;content:counter(item) ". ";font-weight:300;color:#777}.subpoints{margin-top:14px}
+.funding-premium{background:linear-gradient(180deg,#050505 0%,#0b0b0b 100%);color:#fff;border-top:1px solid #000;position:relative;overflow:hidden}
+.funding-premium:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/72px 72px,linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/72px 72px;opacity:.22;pointer-events:none}
+.funding-premium:after{content:"";position:absolute;top:-15%;right:-10%;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.12) 0%,rgba(255,255,255,0) 68%);pointer-events:none}
+.funding-premium .wrap{position:relative;z-index:1}
+.funding-premium .section-head{margin-bottom:38px}
+.funding-premium .section-head .idx{color:#cfcfcf}
+.funding-premium .section-head h2{color:#fff;max-width:11ch}
+.funding-intro{display:grid;grid-template-columns:5fr 7fr;gap:24px;margin-bottom:34px;padding:28px 32px;border:1px solid #2a2a2a;background:rgba(255,255,255,.03);backdrop-filter:blur(6px)}
+.funding-intro .kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800;color:#cfcfcf;margin-bottom:14px}
+.funding-intro .summary{font-size:clamp(22px,2.5vw,34px);font-weight:300;line-height:1.15;letter-spacing:-.02em;color:#fff;max-width:18ch}
+.funding-intro .note{font-size:15px;line-height:1.75;color:#cfcfcf;max-width:64ch}
+.funding-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0;counter-reset:item}
+.funding-grid>li{counter-increment:item;border:1px solid #242424;background:linear-gradient(180deg,rgba(255,255,255,.05) 0%,rgba(255,255,255,.02) 100%);padding:26px 26px 28px;position:relative;min-height:100%;box-shadow:0 12px 32px rgba(0,0,0,.18)}
+.funding-grid>li:before{display:none}
+.funding-grid>li:after{content:counter(item, decimal-leading-zero);position:absolute;top:22px;right:24px;font-size:14px;letter-spacing:.28em;font-weight:800;color:#9f9f9f}
+.funding-grid h3{font-size:clamp(24px,2.6vw,34px);font-weight:300;line-height:1.1;letter-spacing:-.02em;margin-bottom:16px;padding-right:58px;color:#fff}
+.funding-grid h3:before{content:none}
+.funding-grid p{font-size:15px;line-height:1.75;color:#d7d7d7;max-width:none}
+.funding-grid .subpoints{margin-top:14px}
+.funding-grid ul{display:flex;flex-direction:column;gap:10px}
+.funding-grid li ul li{font-size:15px;color:#f1f1f1;padding-left:22px}
+.funding-grid li ul li:before{background:#8d8d8d;width:12px}
+.funding-grid .subpoints li{color:#ededed}
+.funding-grid .mini-label{display:inline-block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;font-weight:800;color:#9e9e9e;margin-bottom:10px}
+.funding-grid>li.no-counter{counter-increment:none}
+.funding-grid>li.no-counter:after{content:none}
+.footer{padding:56px 0 36px;border-top:1px solid #000;background:#000;color:#fff;position:relative;overflow:hidden}
+.footer:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.06) 0%,rgba(255,255,255,0) 45%)}
+.footer .wrap{position:relative;z-index:1;display:grid;grid-template-columns:2fr 1fr;gap:28px;align-items:end}
+.footer .brandline{display:flex;flex-direction:column;gap:12px}
+.footer .brandline strong{font-size:clamp(24px,3vw,38px);font-weight:300;line-height:1.08;letter-spacing:-.02em;color:#fff;max-width:16ch}
+.footer .brandline p{font-size:14px;color:#cfcfcf;max-width:42ch}
+.footer .meta{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.footer span{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800;color:#ccc}
+.footer .meta .ruleline{width:100%;max-width:220px;height:1px;background:#2e2e2e}
+@media(max-width:980px){.hero-grid,.two,.diagram-wrap,.funding-intro,.equity-feature .ef-grid,.equity-feature .ef-head{grid-template-columns:1fr}.three{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:10px}.row .value{text-align:left}.section-head{grid-template-columns:1fr}.hero{min-height:auto}.hero-card{max-width:520px}.equity{grid-template-columns:1fr}.funding-grid{grid-template-columns:1fr}.footer .wrap{grid-template-columns:1fr}.footer .meta{align-items:flex-start}.equity-row{grid-template-columns:1fr;gap:10px}.equity-feature .ef-kicker{padding-top:0}.equity-donut-wrap{justify-content:flex-start}}
+@media(max-width:640px){.stats{grid-template-columns:1fr}td:last-child,th:last-child{text-align:left}.hero h1{font-size:52px}.funding-intro{padding:24px}.funding-grid>li{padding:22px}}
+
+/* ---------- FINAL TOP / HERO UPDATE ---------- */
+nav.top{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  z-index:50;
+  background:rgba(235,235,235,.92);
+  border-bottom:1px solid #000;
+  backdrop-filter:saturate(140%) blur(8px);
+}
+nav.top .inner{
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:18px var(--pad);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+nav.top .brand{
+  font-size:11px;
+  letter-spacing:.24em;
+  font-weight:800;
+  text-transform:uppercase;
+  color:#000;
+}
+nav.top ul{
+  list-style:none;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  gap:34px;
+  margin:0;
+  padding:0;
+}
+nav.top li{
+  padding-left:0;
+  font-size:inherit;
+}
+nav.top li:before{
+  display:none;
+}
+nav.top a{
+  color:#000;
+  text-decoration:none;
+  font-size:11px;
+  letter-spacing:.28em;
+  text-transform:uppercase;
+  font-weight:800;
+}
+nav.top a:hover{
+  text-decoration:underline;
+  text-underline-offset:7px;
+}
+.hero{
+  min-height:100vh;
+  background:#080808;
+  color:#fff;
+  border-top:none;
+  padding:0;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:stretch;
+}
+.hero:after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:34%;
+  background:linear-gradient(0deg,#080808 0%,rgba(8,8,8,.82) 42%,rgba(8,8,8,0) 100%);
+  z-index:1;
+  pointer-events:none;
+}
+.hero > .wrap{
+  position:relative;
+  z-index:3;
+  width:100%;
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  padding-top:150px;
+  padding-bottom:42px;
+}
+.hero .eyebrow{
+  font-size:11px;
+  letter-spacing:.34em;
+  text-transform:uppercase;
+  font-weight:800;
+  color:#fff;
+  display:inline-flex;
+  align-items:center;
+  gap:18px;
+}
+.hero .eyebrow:before{
+  content:"";
+  width:32px;
+  height:1px;
+  background:#fff;
+  display:inline-block;
+}
+.hero .title{
+  align-self:center;
+  font-size:clamp(66px,10.8vw,176px);
+  font-weight:300;
+  line-height:.95;
+  letter-spacing:-.045em;
+  max-width:11.5ch;
+  margin:38px 0 38px;
+  color:#fff;
+}
+.hero .title em{
+  font-style:italic;
+  font-weight:300;
+}
+.hero .meta{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:28px;
+  border-top:1px solid rgba(255,255,255,.18);
+  padding-top:28px;
+}
+.hero .meta div{
+  font-size:11px;
+  letter-spacing:.24em;
+  text-transform:uppercase;
+  font-weight:700;
+  color:#8e8e8e;
+}
+.hero .meta div b{
+  display:block;
+  color:#fff;
+  margin-top:8px;
+  font-size:13px;
+  letter-spacing:.18em;
+  font-weight:800;
+}
+.hero .skyline{
+  position:absolute;
+  right:-3%;
+  bottom:96px;
+  width:62%;
+  max-height:58vh;
+  z-index:2;
+  opacity:.34;
+  filter:grayscale(1);
+  pointer-events:none;
+}
+.hero .skyline rect,
+.hero .skyline line{
+  vector-effect:non-scaling-stroke;
+}
+.hero-card,
+.hero-grid,
+.hero .place{
+  all:unset;
+}
+@media(max-width:900px){
+  nav.top ul{display:none}
+  .hero > .wrap{padding-top:120px}
+  .hero .title{max-width:none;font-size:clamp(58px,16vw,112px)}
+  .hero .skyline{width:110%;right:-18%;bottom:150px;opacity:.18}
+  .hero .meta{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .hero .meta{grid-template-columns:1fr}
+}
+
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="inner">
+    <div class="brand">TKT — 01</div>
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#parameters">Parameters</a></li>
+      <li><a href="#costs">Costs</a></li>
+      <li><a href="#sales">Sales</a></li>
+      <li><a href="#structure">Structure</a></li>
+      <li><a href="#exit">Vision</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Investment Memorandum · 2026</div>
+    <h1 class="title">
+      Business Class<br>
+      <em>Mixed-Use</em><br>
+      Development.
+    </h1>
+    <div class="meta">
+      <div>Location<b>Tashkent, UZ</b></div>
+      <div>Asset Class<b>Mixed-Use</b></div>
+      <div>Total Budget<b>USD 19.6–20.3M</b></div>
+      <div>Estimated Profit<b>USD 9.21M</b></div>
+    </div>
+  </div>
+
+  <svg class="skyline" viewBox="0 0 1440 400" preserveAspectRatio="xMidYEnd slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="heroFade" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0%" stop-color="#000" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#000" stop-opacity=".95"/>
+      </linearGradient>
+    </defs>
+
+    <g fill="#141414">
+      <rect x="0" y="250" width="100" height="150"/>
+      <rect x="105" y="220" width="80" height="180"/>
+      <rect x="190" y="260" width="120" height="140"/>
+      <rect x="320" y="240" width="90" height="160"/>
+      <rect x="1080" y="260" width="80" height="140"/>
+      <rect x="1170" y="230" width="100" height="170"/>
+      <rect x="1280" y="250" width="160" height="150"/>
+    </g>
+
+    <g fill="#202020">
+      <rect x="80" y="180" width="120" height="220"/>
+      <rect x="220" y="200" width="100" height="200"/>
+      <rect x="1000" y="190" width="120" height="210"/>
+      <rect x="1230" y="170" width="80" height="230"/>
+    </g>
+
+    <g fill="#6b6b6b">
+      <rect x="520" y="80" width="180" height="320"/>
+      <rect x="710" y="60" width="200" height="340"/>
+      <rect x="920" y="100" width="160" height="300"/>
+    </g>
+
+    <g fill="#080808">
+      <rect x="610" y="80" width="2" height="320"/>
+      <rect x="810" y="60" width="2" height="340"/>
+      <rect x="1000" y="100" width="2" height="300"/>
+    </g>
+
+    <g fill="#080808">
+      <g>
+        <rect x="540" y="110" width="12" height="14"/><rect x="560" y="110" width="12" height="14"/><rect x="580" y="110" width="12" height="14"/><rect x="620" y="110" width="12" height="14"/><rect x="640" y="110" width="12" height="14"/><rect x="680" y="110" width="12" height="14"/>
+        <rect x="540" y="140" width="12" height="14"/><rect x="580" y="140" width="12" height="14"/><rect x="620" y="140" width="12" height="14"/><rect x="660" y="140" width="12" height="14"/>
+        <rect x="540" y="170" width="12" height="14"/><rect x="560" y="170" width="12" height="14"/><rect x="600" y="170" width="12" height="14"/><rect x="640" y="170" width="12" height="14"/><rect x="680" y="170" width="12" height="14"/>
+        <rect x="540" y="200" width="12" height="14"/><rect x="580" y="200" width="12" height="14"/><rect x="620" y="200" width="12" height="14"/><rect x="660" y="200" width="12" height="14"/>
+        <rect x="540" y="230" width="12" height="14"/><rect x="580" y="230" width="12" height="14"/><rect x="660" y="230" width="12" height="14"/><rect x="680" y="230" width="12" height="14"/>
+        <rect x="540" y="260" width="12" height="14"/><rect x="600" y="260" width="12" height="14"/><rect x="640" y="260" width="12" height="14"/><rect x="680" y="260" width="12" height="14"/>
+        <rect x="560" y="290" width="12" height="14"/><rect x="600" y="290" width="12" height="14"/><rect x="640" y="290" width="12" height="14"/>
+        <rect x="540" y="320" width="12" height="14"/><rect x="580" y="320" width="12" height="14"/><rect x="620" y="320" width="12" height="14"/><rect x="660" y="320" width="12" height="14"/><rect x="680" y="320" width="12" height="14"/>
+        <rect x="560" y="350" width="12" height="14"/><rect x="620" y="350" width="12" height="14"/><rect x="680" y="350" width="12" height="14"/>
+      </g>
+
+      <g>
+        <rect x="730" y="90" width="12" height="14"/><rect x="750" y="90" width="12" height="14"/><rect x="770" y="90" width="12" height="14"/><rect x="830" y="90" width="12" height="14"/><rect x="850" y="90" width="12" height="14"/><rect x="870" y="90" width="12" height="14"/><rect x="890" y="90" width="12" height="14"/>
+        <rect x="730" y="120" width="12" height="14"/><rect x="770" y="120" width="12" height="14"/><rect x="830" y="120" width="12" height="14"/><rect x="870" y="120" width="12" height="14"/>
+        <rect x="750" y="150" width="12" height="14"/><rect x="790" y="150" width="12" height="14"/><rect x="850" y="150" width="12" height="14"/><rect x="890" y="150" width="12" height="14"/>
+        <rect x="730" y="180" width="12" height="14"/><rect x="770" y="180" width="12" height="14"/><rect x="830" y="180" width="12" height="14"/><rect x="870" y="180" width="12" height="14"/><rect x="890" y="180" width="12" height="14"/>
+        <rect x="750" y="210" width="12" height="14"/><rect x="790" y="210" width="12" height="14"/><rect x="850" y="210" width="12" height="14"/><rect x="870" y="210" width="12" height="14"/>
+        <rect x="730" y="240" width="12" height="14"/><rect x="770" y="240" width="12" height="14"/><rect x="830" y="240" width="12" height="14"/><rect x="890" y="240" width="12" height="14"/>
+        <rect x="750" y="270" width="12" height="14"/><rect x="790" y="270" width="12" height="14"/><rect x="850" y="270" width="12" height="14"/><rect x="870" y="270" width="12" height="14"/>
+        <rect x="730" y="300" width="12" height="14"/><rect x="770" y="300" width="12" height="14"/><rect x="830" y="300" width="12" height="14"/><rect x="850" y="300" width="12" height="14"/><rect x="890" y="300" width="12" height="14"/>
+        <rect x="750" y="330" width="12" height="14"/><rect x="830" y="330" width="12" height="14"/><rect x="870" y="330" width="12" height="14"/>
+        <rect x="730" y="360" width="12" height="14"/><rect x="770" y="360" width="12" height="14"/><rect x="830" y="360" width="12" height="14"/><rect x="870" y="360" width="12" height="14"/>
+      </g>
+
+      <g>
+        <rect x="940" y="130" width="12" height="14"/><rect x="960" y="130" width="12" height="14"/><rect x="980" y="130" width="12" height="14"/><rect x="1020" y="130" width="12" height="14"/><rect x="1040" y="130" width="12" height="14"/>
+        <rect x="940" y="160" width="12" height="14"/><rect x="980" y="160" width="12" height="14"/><rect x="1020" y="160" width="12" height="14"/><rect x="1060" y="160" width="12" height="14"/>
+        <rect x="960" y="190" width="12" height="14"/><rect x="1000" y="190" width="12" height="14"/><rect x="1040" y="190" width="12" height="14"/>
+        <rect x="940" y="220" width="12" height="14"/><rect x="980" y="220" width="12" height="14"/><rect x="1020" y="220" width="12" height="14"/><rect x="1060" y="220" width="12" height="14"/>
+        <rect x="960" y="250" width="12" height="14"/><rect x="1000" y="250" width="12" height="14"/><rect x="1040" y="250" width="12" height="14"/>
+        <rect x="940" y="280" width="12" height="14"/><rect x="980" y="280" width="12" height="14"/><rect x="1040" y="280" width="12" height="14"/>
+        <rect x="960" y="310" width="12" height="14"/><rect x="1000" y="310" width="12" height="14"/><rect x="1040" y="310" width="12" height="14"/><rect x="1060" y="310" width="12" height="14"/>
+        <rect x="940" y="340" width="12" height="14"/><rect x="980" y="340" width="12" height="14"/><rect x="1020" y="340" width="12" height="14"/>
+        <rect x="940" y="370" width="12" height="14"/><rect x="1000" y="370" width="12" height="14"/><rect x="1040" y="370" width="12" height="14"/>
+      </g>
+    </g>
+
+    <rect x="0" y="350" width="1440" height="50" fill="url(#heroFade)"/>
+  </svg>
+</header>
+
+
+<section id="overview">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="idx">1</div>
+      <h2>Project Overview</h2>
+    </div>
+    <div class="two">
+      <p>Proposed development of a premium mixed-use residential and commercial complex in central Tashkent.</p>
+      <div class="two" style="gap:40px">
+        <div class="block">
+          <div class="label" style="margin-bottom:18px">The project is planned as</div>
+          <ul>
+            <li>Premium residential apartments</li>
+            <li>Ground-floor commercial area</li>
+            <li>Two-level underground parking</li>
+            <li>Premium lobby and infrastructure</li>
+            <li>Potential serviced apartment / hospitality component</li>
+          </ul>
+        </div>
+        <div class="block">
+          <div class="label" style="margin-bottom:18px">Project will target</div>
+          <ul>
+            <li>Upper-middle and premium local buyers</li>
+            <li>Expats</li>
+            <li>Investors</li>
+            <li>Rental-income buyers</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="parameters">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="idx">2</div>
+      <h2>Project Parameters</h2>
+    </div>
+    <div class="diagram-wrap">
+      <div>
+        <div class="label" style="margin-bottom:24px">Land Plot</div>
+        <div class="stats">
+          <div class="stat"><div class="n">2,500</div><div class="u">sqm</div><div class="d">Total land size</div></div>
+          <div class="stat"><div class="n">2,000</div><div class="u">sqm</div><div class="d">Buildable footprint: approx.</div></div>
+        </div>
+        <svg class="building-svg" viewBox="0 0 440 650">
+          <g font-family="Open Sans" font-size="11" fill="#000" letter-spacing="2">
+            <g stroke="#000" stroke-width="1" fill="#fff">
+              <rect x="92" y="36" width="250" height="43"/>
+              <rect x="92" y="79" width="250" height="43"/>
+              <rect x="92" y="122" width="250" height="43"/>
+              <rect x="92" y="165" width="250" height="43"/>
+              <rect x="92" y="208" width="250" height="43"/>
+              <rect x="92" y="251" width="250" height="43"/>
+              <rect x="92" y="294" width="250" height="43"/>
+              <rect x="92" y="337" width="250" height="43"/>
+              <rect x="92" y="380" width="250" height="43"/>
+            </g>
+            <g fill="#000">
+              <g>
+                <rect x="104" y="49" width="28" height="7"/><rect x="143" y="49" width="28" height="7"/><rect x="182" y="49" width="28" height="7"/><rect x="221" y="49" width="28" height="7"/><rect x="260" y="49" width="28" height="7"/><rect x="299" y="49" width="28" height="7"/>
+                <rect x="104" y="62" width="28" height="7"/><rect x="143" y="62" width="28" height="7"/><rect x="182" y="62" width="28" height="7"/><rect x="221" y="62" width="28" height="7"/><rect x="260" y="62" width="28" height="7"/><rect x="299" y="62" width="28" height="7"/>
+              </g>
+              <g transform="translate(0,43)"><rect x="104" y="49" width="28" height="7"/><rect x="143" y="49" width="28" height="7"/><rect x="182" y="49" width="28" height="7"/><rect x="221" y="49" width="28" height="7"/><rect x="260" y="49" width="28" height="7"/><rect x="299" y="49" width="28" height="7"/><rect x="104" y="62" width="28" height="7"/><rect x="143" y="62" width="28" height="7"/><rect x="182" y="62" width="28" height="7"/><rect x="221" y="62" width="28" height="7"/><rect x="260" y="62" width="28" height="7"/><rect x="299" y="62" width="28" height="7"/></g>
+              <g transform="translate(0,86)"><rect x="104" y="49" width="28" height="7"/><rect x="143" y="49" width="28" height="7"/><rect x="182" y="49" width="28" height="7"/><rect x="221" y="49" width="28" height="7"/><rect x="260" y="49" width="28" height="7"/><rect x="299" y="49" width="28" height="7"/><rect x="104" y="62" width="28" height="7"/><rect x="143" y="62" width="28" height="7"/><rect x="182" y="62" width="28" height="7"/><rect x="221" y="62" width="28" height="7"/><rect x="260" y="62" width="28" height="7"/><rect x="299" y="62" width="28" height="7"/></g>
+              <g transform="translate(0,129)"><rect x="104" y="49" width="28" height="7"/><rect x="143" y="49" width="28" height="7"/><rect x="182" y="49" width="28" height="7"/><rect x="221" y="49" width="28" height="7"/><rect x="260" y="49" width="28" height="7"/><rect x="299" y="49" width="28" height="7"/><rect x="104" y="62" width="28" height="7"/><rect x="143" y="62" width="28" height="7"/><rect x="182" y="62" width="28" height="7"/><rect x="221" y="62" width="28" height="7"/><rect x="260" y="62" width="28" height="7"/><rect x="299" y="62" width="28" height="7"/></g>
+              <g transform="translate(0,172)"><rect x="104" y="49" width="28" height="7"/><rect x="143" y="49" width="28" height="7"/><rect x="182" y="49" width="28" height="7"/><rect x="221" y="49" width="28" height="7"/><rect x="260" y="49" width="28" height="7"/><rect x="299" y="49" width="28" height="7"/><rect x="104" y="62" width="28" height="7"/><rect x="143" y="62" width="28" height="7"/><rect x="182" y="62" width="28" height="7"/><rect x="221" y="62" width="28" height="7"/><rect x="260" y="62" width="28" height="7"/><rect x="299" y="62" width="28" height="7"/></g>
+              <g transform="translate(0,215)"><rect x="104" y="49" width="28" height="7"/><rect x="143" y="49" width="28" height="7"/><rect x="182" y="49" width="28" height="7"/><rect x="221" y="49" width="28" height="7"/><rect x="260" y="49" width="28" height="7"/><rect x="299" y="49" width="28" height="7"/><rect x="104" y="62" width="28" height="7"/><rect x="143" y="62" width="28" height="7"/><rect x="182" y="62" width="28" height="7"/><rect x="221" y="62" width="28" height="7"/><rect x="260" y="62" width="28" height="7"/><rect x="299" y="62" width="28" height="7"/></g>
+              <g transform="translate(0,258)"><rect x="104" y="49" width="28" height="7"/><rect x="143" y="49" width="28" height="7"/><rect x="182" y="49" width="28" height="7"/><rect x="221" y="49" width="28" height="7"/><rect x="260" y="49" width="28" height="7"/><rect x="299" y="49" width="28" height="7"/><rect x="104" y="62" width="28" height="7"/><rect x="143" y="62" width="28" height="7"/><rect x="182" y="62" width="28" height="7"/><rect x="221" y="62" width="28" height="7"/><rect x="260" y="62" width="28" height="7"/><rect x="299" y="62" width="28" height="7"/></g>
+              <g transform="translate(0,301)"><rect x="104" y="49" width="28" height="7"/><rect x="143" y="49" width="28" height="7"/><rect x="182" y="49" width="28" height="7"/><rect x="221" y="49" width="28" height="7"/><rect x="260" y="49" width="28" height="7"/><rect x="299" y="49" width="28" height="7"/><rect x="104" y="62" width="28" height="7"/><rect x="143" y="62" width="28" height="7"/><rect x="182" y="62" width="28" height="7"/><rect x="221" y="62" width="28" height="7"/><rect x="260" y="62" width="28" height="7"/><rect x="299" y="62" width="28" height="7"/></g>
+              <g transform="translate(0,344)"><rect x="104" y="49" width="28" height="7"/><rect x="143" y="49" width="28" height="7"/><rect x="182" y="49" width="28" height="7"/><rect x="221" y="49" width="28" height="7"/><rect x="260" y="49" width="28" height="7"/><rect x="299" y="49" width="28" height="7"/><rect x="104" y="62" width="28" height="7"/><rect x="143" y="62" width="28" height="7"/><rect x="182" y="62" width="28" height="7"/><rect x="221" y="62" width="28" height="7"/><rect x="260" y="62" width="28" height="7"/><rect x="299" y="62" width="28" height="7"/></g>
+            </g>
+            <rect x="92" y="423" width="250" height="48" fill="#000"/>
+            <text x="217" y="453" fill="#fff" text-anchor="middle" font-weight="800" letter-spacing="3">GROUND FLOOR · RETAIL</text>
+            <line x1="68" y1="492" x2="366" y2="492" stroke="#000" stroke-width="1" stroke-dasharray="3 5"/>
+            <rect x="92" y="513" width="250" height="42" fill="#fff" stroke="#000" stroke-width="1"/>
+            <text x="217" y="540" text-anchor="middle" font-weight="700" letter-spacing="3">PARKING −1</text>
+            <rect x="92" y="562" width="250" height="42" fill="#fff" stroke="#000" stroke-width="1"/>
+            <text x="217" y="589" text-anchor="middle" font-weight="700" letter-spacing="3">PARKING −2</text>
+            <g font-size="10" letter-spacing="2" fill="#000">
+              <text x="356" y="62">F09</text><text x="356" y="105">F08</text><text x="356" y="148">F07</text><text x="356" y="191">F06</text><text x="356" y="234">F05</text><text x="356" y="277">F04</text><text x="356" y="320">F03</text><text x="356" y="363">F02</text><text x="356" y="406">F01</text>
+            </g>
+            <line x1="92" y1="32" x2="342" y2="32" stroke="#000" stroke-width="2"/>
+            <line x1="70" y1="36" x2="70" y2="471" stroke="#000" stroke-width="0.7"/>
+            <line x1="65" y1="36" x2="75" y2="36" stroke="#000" stroke-width="0.7"/>
+            <line x1="65" y1="471" x2="75" y2="471" stroke="#000" stroke-width="0.7"/>
+            <text x="57" y="260" text-anchor="middle" transform="rotate(-90,57,260)" font-size="10" letter-spacing="2">~20,000 SQM</text>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <div class="block">
+          <div class="label" style="margin-bottom:18px">Construction Parameters</div>
+          <div class="rows">
+            <div class="row"><div class="big">10</div><div><strong>Above-ground floors</strong></div><div></div></div>
+            <div class="row"><div class="big">2</div><div><strong>Underground parking floors</strong></div><div></div></div>
+            <div class="row"><div class="big">20K</div><div><strong>Total construction area: approx. 20,000 sqm above ground</strong></div><div></div></div>
+            <div class="row"><div class="big">4K</div><div><strong>Additional underground parking area approx. 4,000 sqm</strong></div><div></div></div>
+          </div>
+        </div>
+        <div class="block">
+          <div class="label" style="margin-bottom:18px">Estimated Saleable Area</div>
+          <p style="margin-bottom:18px">Approximate saleable area:</p>
+          <ul>
+            <li>16,000 sqm residential/commercial</li>
+            <li>2,800 sqm parking lot (233 parking spots approx. USD10,000 each)</li>
+            <li>Remaining area allocated to:</li>
+          </ul>
+          <ul style="margin-top:12px;margin-left:24px">
+            <li>common areas</li>
+            <li>technical rooms</li>
+            <li>lobby</li>
+            <li>circulation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="positioning" class="dark">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="idx">3</div>
+      <h2>Market Positioning</h2>
+    </div>
+    <div class="two">
+      <p>The project is positioned within the premium segment of the Tashkent real estate market.</p>
+      <div class="block" style="border-color:#fff">
+        <div class="label" style="margin-bottom:18px">Expected advantages</div>
+        <ul>
+          <li>Prime location</li>
+          <li>Modern architecture</li>
+          <li>Premium finishes</li>
+          <li>Parking infrastructure</li>
+          <li>Strong rental demand</li>
+          <li>High appreciation potential</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="costs">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="idx">4</div>
+      <h2>Estimated Development Costs</h2>
+    </div>
+    <div class="rows">
+      <div class="row"><div class="label">Land Acquisition</div><div><strong>Estimated land cost:</strong><br>USD1.8M – 2.5M<br><br><span class="muted">(Based on USD 80,000–100,000 per 100 sqm)</span></div><div class="value">USD1.8M – 2.5M</div></div>
+      <div class="row"><div class="label">Construction Cost</div><div><strong>Estimated construction cost:</strong><br>USD 700 per sqm<br><br><strong>Estimated total construction budget:</strong><br>USD 16.8M<br><br><span class="muted">Including:</span><ul style="margin-top:12px"><li>structural works</li><li>MEP</li><li>façade</li><li>elevators</li><li>premium common areas</li><li>underground parking</li></ul></div><div class="value">USD 16.8M</div></div>
+      <div class="row"><div class="label">Additional Costs</div><div><strong>Estimated additional project costs:</strong><br>USD 1M<br><br><span class="muted">Including:</span><ul style="margin-top:12px"><li>permits</li><li>design</li><li>consultants</li><li>legal</li><li>marketing</li><li>sales</li><li>contingencies</li></ul></div><div class="value">USD 1M</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="budget">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="idx">5</div>
+      <h2>Total Estimated Project Cost</h2>
+    </div>
+    <div class="two" style="align-items:start">
+      <table>
+        <thead><tr><th>Item</th><th>Estimated Cost</th></tr></thead>
+        <tbody>
+          <tr><td>Land</td><td>$1.8M – $2.5M</td></tr>
+          <tr><td>Construction</td><td>$16.8M</td></tr>
+          <tr><td>Additional Costs</td><td>$1M</td></tr>
+          <tr class="total"><td>Total Estimated Budget</td><td>$19.6M – $20.3M (Investor Guarantees this amount, however the project will be based on “working capital model”)</td></tr>
+        </tbody>
+      </table>
+      <div class="callout">
+        <div class="label">Estimated Investor Initial Capital Deployment</div>
+        <div class="big">Approx. USD 6M</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sales" class="dark">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="idx">6</div>
+      <h2>Sales Assumptions</h2>
+    </div>
+    <div class="three">
+      <div class="card"><div class="label">Excavation / Pre-Sales</div><div class="big">USD1,800</div><p class="muted">per sqm (2,500sqm to be sold)</p></div>
+      <div class="card"><div class="label">Mid-Construction</div><div class="big">USD2,100</div><p class="muted">per sqm (6,500sqm to be sold)</p></div>
+      <div class="card"><div class="label">Near Completion Sales</div><div class="big">USD2,500</div><p class="muted">per sqm (3,800sqm to be sold)</p></div>
+    </div>
+    <div class="two" style="margin-top:46px;align-items:start">
+      <div class="block" style="border-color:#fff">
+        <div class="label" style="margin-bottom:12px">Parking lot sales</div>
+        <p>186 spots USD10,000 each</p>
+      </div>
+      <div class="two" style="gap:1px;background:#fff;border:1px solid #fff">
+        <div class="card"><div class="label">Total Revenue</div><div class="big">USD 29,510,000.00</div></div>
+        <div class="card"><div class="label">Estimated Profit</div><div class="big">USD 9,210,000.00</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="structure">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="idx">8</div>
+      <h2>Investor Structure</h2>
+    </div>
+    <div class="block">
+      <h3 style="font-size:clamp(26px,3.5vw,48px);font-weight:300;line-height:1.1;margin-bottom:18px">Proposed SPV Structure</h3>
+      <p>A dedicated SPV (Special Purpose Vehicle) shall be established for the Project.</p>
+    </div>
+    <div class="two" style="margin-top:46px">
+      <div class="block">
+        <div class="label" style="margin-bottom:18px">Investor</div>
+        <ul><li>Provides 100% project financing</li><li>Funds land acquisition</li><li>Funds construction</li><li>Covers cash-flow shortages if required</li></ul>
+      </div>
+      <div class="block">
+        <div class="label" style="margin-bottom:18px">Operating Partner / Managing Developer</div>
+        <ul><li>Sources and structures the project</li><li>Manages land acquisition process</li><li>Obtains permits and approvals</li><li>Leads construction execution</li><li>Oversees procurement and contractors</li><li>Manages sales and development strategy</li><li>Oversees project delivery</li></ul>
+      </div>
+    </div>
+    <div class="equity-feature">
+      <div class="ef-head">
+        <div class="ef-kicker">09 — Equity<br>Allocation</div>
+        <h3 class="ef-title">Proposed <em>equity allocation.</em></h3>
+      </div>
+      <div class="ef-grid">
+        <div class="equity-donut-wrap">
+          <div class="equity-donut" aria-hidden="true">
+            <span class="label20">20%</span>
+            <span class="label80">80%</span>
+          </div>
+        </div>
+        <div class="equity-side">
+          <div class="equity-row">
+            <div class="num">80<span class="pc">%</span></div>
+            <div class="info">
+              <div class="ttl">Investor</div>
+              <p>12,800 saleable sqm · 186 parking spots</p>
+            </div>
+          </div>
+          <div class="equity-row">
+            <div class="num">20<span class="pc">%</span></div>
+            <div class="info">
+              <div class="ttl">Operating Partner</div>
+              <p>3,200 saleable sqm · 47 parking spots</p>
+            </div>
+          </div>
+          <div class="equity-approval">
+            <div class="ttl">Joint Approval Matters</div>
+            <p>Refinancing · Major budget increase · Change of project concept · Admission of new investors.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="funding-short" class="dark">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="idx">—</div>
+      <h2>Funding Protection Mechanism</h2>
+    </div>
+    <div class="two">
+      <div class="block" style="border-color:#fff">
+        <div class="label" style="margin-bottom:18px">Investor shall guarantee</div>
+        <ul><li>uninterrupted financing of construction;</li><li>timely capital injections;</li><li>funding of approved budgets;</li><li>coverage of temporary cash-flow shortages.</li></ul>
+      </div>
+      <div class="block" style="border-color:#fff">
+        <div class="label" style="margin-bottom:18px">Failure to provide required financing may result in</div>
+        <ul><li>priority return rights for substitute financing;</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="exit">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="idx">—</div>
+      <h2>Project Exit Options</h2>
+    </div>
+    <div class="two">
+      <div class="block">
+        <div class="label" style="margin-bottom:18px">Potential exit strategies</div>
+        <ul><li>unit-by-unit sales;</li><li>partial rental retention;</li><li>serviced apartment model;</li><li>institutional sale;</li><li>long-term rental income portfolio.</li></ul>
+      </div>
+      <div class="block">
+        <div class="label" style="margin-bottom:18px">Strategic Vision</div>
+        <p>The Project is intended not only as a standalone development, but as the foundation for a scalable premium development platform in Tashkent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="brandline">
+      <span>Business Class Mixed-Use Development Project</span>
+      <strong>Tashkent, Uzbekistan</strong>
+      <p>Premium mixed-use development concept with residential, commercial, parking and structured investor protection framework.</p>
+    </div>
+    <div class="meta">
+      <span>Project Memorandum</span>
+      <div class="ruleline"></div>
+      <span>Prepared for presentation</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
